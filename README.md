@@ -1,4 +1,4 @@
-## Collection of Lightning Scripts
+Collection of Lightning Scripts
 
 Those are most likely so highly custom tailored, that these are not really 1by1 useful to you.
 However, sharing some of the code repositories might help you overcome some coding challenges, 
